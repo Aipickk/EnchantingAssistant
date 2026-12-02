@@ -438,7 +438,12 @@ local function RefreshStepPage(skill)
     ui.recipe.tipKind, ui.recipe.tipID = "spell", step.spell
 
     local mats, crafts = ns.MaterialsLeft(step, skill)
-    ui.craftsLeft:SetText(string.format(step.kind == "disenchant" and L["DISENCHANT_LEFT"] or L["CRAFTS_LEFT"], crafts))
+    local leftKey = step.kind == "disenchant" and "DISENCHANT_LEFT" or "CRAFTS_LEFT"
+    if crafts == 1 then
+        ui.craftsLeft:SetText(L[leftKey .. "_ONE"])
+    else
+        ui.craftsLeft:SetText(string.format(L[leftKey], crafts))
+    end
     ui.stepBar:SetValue((math.max(skill, step.min) - step.min) / (step.max - step.min))
 
     local lines = {}
@@ -459,6 +464,7 @@ local function RefreshStepPage(skill)
         lines[#lines + 1] = L[step.note]
     end
     ui.source:SetText(table.concat(lines, "\n"))
+    ns.RedrawText(ui.source)
 
     -- The rod this enchant needs (each enchant asks for its own rod).
     local toolsHeight = 0
@@ -469,6 +475,7 @@ local function RefreshStepPage(skill)
         ui.tools:SetText(string.format(owned and L["TOOL_OK"] or L["TOOL_MISSING"], name))
         ui.tools:SetTextColor(unpack(color))
         ui.tools:Show()
+        ns.RedrawText(ui.tools)
         toolsHeight = ui.tools:GetStringHeight() + 6
     else
         ui.tools:Hide()
@@ -516,6 +523,8 @@ local function RefreshStepPage(skill)
         local name = ns.GetSpellName(nextStep.spell) or L["LOADING"]
         ui.nextStep:SetText(string.format(L["NEXT_STEP"], nextStep.min, nextStep.max, name))
         ui.nextStep:Show()
+        ns.RedrawText(ui.nextStep)
+        ns.RedrawText(ui.credit)
     else
         ui.nextStep:Hide()
     end

@@ -80,6 +80,7 @@ ns.RECIPES = {
     { spell = 14293, product = 11287, skill = 10, source = "trainer", mats = { { 4470, 1 }, { 10938, 1 } } }, -- Lesser Magic Wand
     { spell = 1245321, product = 247789, skill = 10, source = "known", mats = { { 4470, 1 }, { 247786, 1 } } }, -- Novice's Practice Wand
     { spell = 7420, skill = 15, source = "trainer", mats = { { 10940, 1 } } }, -- Enchant Chest - Inferior Stamina
+    { spell = 7418, skill = 20, source = "known", mats = { { 247786, 1 } } }, -- Enchant Bracer - Inferior Stamina
     { spell = 7443, skill = 20, source = "item", item = 6342, mats = { { 10938, 1 } } }, -- Enchant Chest - Minor Intellect
     { spell = 1230643, product = 279976, skill = 20, source = "trainer", mats = { { 4470, 1 }, { 10940, 1 } } }, -- Enchanted Lute
     { spell = 7426, skill = 40, source = "trainer", mats = { { 10938, 1 } } }, -- Enchant Chest - Minor Absorption
@@ -91,6 +92,7 @@ ns.RECIPES = {
     { spell = 7771, skill = 70, source = "trainer", mats = { { 10940, 2 } } }, -- Enchant Cloak - Minor Protection
     { spell = 14807, product = 11288, skill = 70, source = "trainer", mats = { { 4470, 1 }, { 10938, 2 } } }, -- Greater Magic Wand
     { spell = 7779, skill = 80, source = "trainer", mats = { { 10940, 1 }, { 10938, 2 } } }, -- Enchant Bracer - Minor Agility
+    { spell = 7428, skill = 80, source = "known", mats = { { 10938, 1 } } }, -- Enchant Bracer - Minor Deflect
     { spell = 7782, skill = 80, source = "item", item = 6347, mats = { { 10940, 3 } } }, -- Enchant Bracer - Minor Strength
     { spell = 7776, skill = 80, source = "item", item = 6346, mats = { { 10938, 2 } } }, -- Enchant Chest - Lesser Intellect
     { spell = 1248459, skill = 90, source = "item", item = 249475, mats = { { 10938, 2 } } }, -- Enchant Bracer - Minor Healing Power

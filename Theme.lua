@@ -69,17 +69,40 @@ for _, path in ipairs({ ns.THEME.titleFont, ns.THEME.bodyFont }) do
     end
 end
 
+-- Draws a themed FontString again. Seen in game on 2 December 2026: some
+-- wrapped texts placed only once (step source, next step, credits) stayed
+-- blank although their text was set. So the font is set at another size
+-- and back (new glyphs), the text is set again, and the anchors are placed
+-- again so the game lays the text out anew.
 local function Redraw(fs)
     local font = themed[fs]
     if not font then
         return
     end
+    pcall(fs.SetFont, fs, font[1], font[2] + 1, font[3])
     pcall(fs.SetFont, fs, font[1], font[2], font[3])
     local text = fs:GetText()
     if text and text ~= "" then
         fs:SetText(" ")
         fs:SetText(text)
     end
+    if fs.GetNumPoints and fs.GetPoint and fs.ClearAllPoints then
+        local points = {}
+        for i = 1, fs:GetNumPoints() or 0 do
+            points[#points + 1] = { fs:GetPoint(i) }
+        end
+        if #points > 0 then
+            fs:ClearAllPoints()
+            for _, pt in ipairs(points) do
+                fs:SetPoint(unpack(pt))
+            end
+        end
+    end
+end
+
+-- Redraws one FontString (used by the pages each time they set a text).
+function ns.RedrawText(fs)
+    Redraw(fs)
 end
 
 function ns.RedrawFonts()
