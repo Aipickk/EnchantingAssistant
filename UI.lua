@@ -1,6 +1,8 @@
 local _, ns = ...
 local L = ns.L
 
+local QUALITY_HEX = { [0] = "ff9d9d9d", "ffffffff", "ff1eff00", "ff0070dd", "ffa335ee", "ffff8000" }
+
 ----------------------------------------------------------------------
 -- Look and layout
 ----------------------------------------------------------------------
@@ -400,6 +402,7 @@ local function BuildStepPage()
     end
 
     ui.whereNote = Text(mats, "GameFontHighlightSmall", C.text, width - 20)
+    ui.gearNote = Text(mats, "GameFontHighlightSmall", C.text, width - 20)
 
     ui.nextStep = Text(page, "GameFontHighlightSmall", C.muted, width)
     ui.nextStep:SetPoint("TOPLEFT", mats, "BOTTOMLEFT", 2, -10)
@@ -515,6 +518,37 @@ local function RefreshStepPage(skill)
     else
         ui.whereNote:Hide()
     end
+    local gear = ns.GearSuggestions(skill, 3)
+    if #gear > 0 then
+        local lines = { L["GEAR_TITLE"] }
+        for _, g in ipairs(gear) do
+            local name = ns.GetItemName(g.item) or L["LOADING"]
+            local color = QUALITY_HEX[g.quality] or "ffffffff"
+            local where
+            if g.known then
+                where = L["GEAR_KNOWN"]
+            elseif g.recipe.source == "trainer" then
+                where = L["GEAR_SOURCE_trainer"]
+            elseif g.recipe.source == "quest" then
+                local quest = ns.QuestText(g.recipe)
+                where = quest and string.format(L["GEAR_PATTERN_AT"], quest) or L["GEAR_SOURCE_other"]
+            elseif g.recipe.item then
+                local text = ns.RecipeSourceText(g.recipe.item, 1)
+                if text then
+                    where = string.format(L["GEAR_PATTERN_AT"], (text:gsub("^%u", string.lower)))
+                end
+            end
+            lines[#lines + 1] = string.format(L["GEAR_LINE"], color, name, g.level, where or L["GEAR_SOURCE_other"])
+        end
+        ui.gearNote:ClearAllPoints()
+        ui.gearNote:SetPoint("TOPLEFT", 10, -y)
+        ui.gearNote:SetText(table.concat(lines, "\n"))
+        ui.gearNote:Show()
+        y = y + ui.gearNote:GetStringHeight() + 8
+    else
+        ui.gearNote:Hide()
+    end
+
     ui.matsCard:SetHeight(y + 2)
     ui.matsCard:Show()
 

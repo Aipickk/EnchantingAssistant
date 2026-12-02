@@ -150,3 +150,11 @@ L["DISENCHANT_LEFT"] = "Environ %d objets à désenchanter"
 L["DISENCHANT_HINT"] = "Désenchante des objets verts (inhabituels) ou mieux : chacun peut donner un point de compétence jusqu'à 20 (la chance baisse ensuite, et s'arrête à 60). Garde les poussières et les essences pour les étapes suivantes."
 L["CRAFTS_LEFT_ONE"] = "Environ 1 enchantement ou fabrication restant"
 L["DISENCHANT_LEFT_ONE"] = "Environ 1 objet à désenchanter"
+
+-- Équipement à fabriquer et utiliser
+L["GEAR_TITLE"] = "À fabriquer pour t'équiper :"
+L["GEAR_LINE"] = "- |c%s%s|r (niveau %d), %s"
+L["GEAR_KNOWN"] = "recette connue"
+L["GEAR_SOURCE_trainer"] = "recette chez ton maître"
+L["GEAR_SOURCE_other"] = "formule à trouver"
+L["GEAR_PATTERN_AT"] = "formule : %s"

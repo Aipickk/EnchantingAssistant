@@ -149,3 +149,11 @@ L["DISENCHANT_LEFT"] = "About %d items to disenchant"
 L["DISENCHANT_HINT"] = "Disenchant green (Uncommon) or better items: each one can give a skill point up to 20 (the chance drops after that, and it stops at 60). Keep the dust and essences for the next steps."
 L["CRAFTS_LEFT_ONE"] = "About 1 enchant or craft left"
 L["DISENCHANT_LEFT_ONE"] = "About 1 item to disenchant"
+
+-- Gear to craft and use
+L["GEAR_TITLE"] = "To craft and use yourself:"
+L["GEAR_LINE"] = "- |c%s%s|r (level %d), %s"
+L["GEAR_KNOWN"] = "recipe known"
+L["GEAR_SOURCE_trainer"] = "recipe at your trainer"
+L["GEAR_SOURCE_other"] = "formula to find"
+L["GEAR_PATTERN_AT"] = "formula: %s"
