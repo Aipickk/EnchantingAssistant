@@ -65,6 +65,7 @@ ns.STEPS = {
 -- Parts the route makes itself. The shopping list adds what is missing
 -- and counts their materials (makes: items per craft).
 ns.PARTS = {
+    { item = 247786, makes = 3, mats = { { 10940, 1 } } }, -- Mote of Magic (Dust to Motes: 1 Strange Dust gives 3)
 }
 
 -- Every Enchanting recipe of WoW Forever (Wowhead, 1 December 2026), in skill
