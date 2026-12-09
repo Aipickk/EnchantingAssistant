@@ -93,8 +93,8 @@ L["REP_F"] = "Amical"
 L["REP_H"] = "Honoré"
 L["FAVOR_CAMP_A"] = "Administration commerciale d'Azeroth"
 L["FAVOR_CAMP_H"] = "Transports logistiques Durotar"
-L["FAVOR_HOW_A"] = "Faveur marchande : remplis des Caisses égarées (butin, hôtel des ventes) et rapporte-les à Marcy Fournier, au camp de l'Administration commerciale d'Azeroth (Three Corners, à l'ouest des Carmines)."
-L["FAVOR_HOW_H"] = "Faveur marchande : remplis des Caisses égarées (butin, hôtel des ventes) et rapporte-les à Dokimi, au camp des Transports logistiques Durotar (à l'ouest de la Croisée, Les Tarides)."
+L["FAVOR_HOW_A"] = "Faveur marchande : remplis des Caisses égarées (butin, hôtel des ventes) et rapporte-les à Marcy Fournier, au camp de l'Administration commerciale d'Azeroth (Three Corners, à l'ouest des Carmines). Quêtes uniques au camp : « Étiquette d'envoi » (1re caisse : 50 Faveur, 2000 réputation), « You're Hired! » (3 caisses de plus : 25 Faveur, 3000 réputation) et « Special Deliveries » (3 Commissions d'artisan : 30 Faveur, 4000 réputation). Les Commissions d'artisan (Commissions scellées, butin dans le monde) sont maintenant des quêtes uniques : 175 / 225 / 300 réputation et jusqu'à 1 po / 2 po 50 pa / 6 po (compagnon / expert / artisan ; expert dès le niveau 20, artisan dès le niveau 35)."
+L["FAVOR_HOW_H"] = "Faveur marchande : remplis des Caisses égarées (butin, hôtel des ventes) et rapporte-les à Dokimi, au camp des Transports logistiques Durotar (à l'ouest de la Croisée, Les Tarides). Quêtes uniques au camp : « Étiquette d'envoi » (1re caisse : 50 Faveur, 2000 réputation), « You're Hired! » (3 caisses de plus : 25 Faveur, 3000 réputation) et « Special Deliveries » (3 Commissions d'artisan : 30 Faveur, 4000 réputation). Les Commissions d'artisan (Commissions scellées, butin dans le monde) sont maintenant des quêtes uniques : 175 / 225 / 300 réputation et jusqu'à 1 po / 2 po 50 pa / 6 po (compagnon / expert / artisan ; expert dès le niveau 20, artisan dès le niveau 35)."
 L["SOURCE_UNKNOWN"] = "Wowhead ne dit pas encore d'où vient cette recette"
 
 -- Autres composants

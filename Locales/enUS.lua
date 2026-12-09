@@ -92,8 +92,8 @@ L["REP_F"] = "Friendly"
 L["REP_H"] = "Honored"
 L["FAVOR_CAMP_A"] = "Azeroth Commerce Authority"
 L["FAVOR_CAMP_H"] = "Durotar Supply and Logistics"
-L["FAVOR_HOW_A"] = "Merchant's Favor: fill Waylaid Crates (world drops, auction house) and hand them in to Marcy Baker at the Azeroth Commerce Authority camp (Three Corners, west of Redridge Mountains)."
-L["FAVOR_HOW_H"] = "Merchant's Favor: fill Waylaid Crates (world drops, auction house) and hand them in to Dokimi at the Durotar Supply and Logistics camp (west of the Crossroads, The Barrens)."
+L["FAVOR_HOW_A"] = "Merchant's Favor: fill Waylaid Crates (world drops, auction house) and hand them in to Marcy Baker at the Azeroth Commerce Authority camp (Three Corners, west of Redridge Mountains). One-time quests at the camp: \"Shipping Label\" (first crate: 50 Favor, 2000 reputation), \"You're Hired!\" (3 more crates: 25 Favor, 3000 reputation) and \"Special Deliveries\" (3 Craftsman's Writs: 30 Favor, 4000 reputation). Craftsman's Writs (Sealed Writs, world drops) are now one-time quests: 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35)."
+L["FAVOR_HOW_H"] = "Merchant's Favor: fill Waylaid Crates (world drops, auction house) and hand them in to Dokimi at the Durotar Supply and Logistics camp (west of the Crossroads, The Barrens). One-time quests at the camp: \"Shipping Label\" (first crate: 50 Favor, 2000 reputation), \"You're Hired!\" (3 more crates: 25 Favor, 3000 reputation) and \"Special Deliveries\" (3 Craftsman's Writs: 30 Favor, 4000 reputation). Craftsman's Writs (Sealed Writs, world drops) are now one-time quests: 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35)."
 L["SOURCE_UNKNOWN"] = "Wowhead does not say yet where this recipe comes from"
 
 -- Other materials

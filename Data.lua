@@ -368,7 +368,7 @@ ns.SOURCES = {
     [18259] = { spell = 22749, drops = { { "Baron Geddon", { 2717 }, "" }, { "Garr", { 2717 }, "" }, { "Magmadar", { 2717 }, "" } }, dropCount = 7 },  -- Formula: Enchant Weapon - Spell Power
     [18260] = { spell = 22750, drops = { { "Baron Geddon", { 2717 }, "" }, { "Golemagg the Incinerator", { 2717 }, "" }, { "Magmadar", { 2717 }, "" } }, dropCount = 7 },  -- Formula: Enchant Weapon - Healing Power
     [19444] = { spell = 23799, rep = { "Thorium Brotherhood", "F" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Formula: Enchant Weapon - Strength
-    [19445] = { spell = 23800, rep = { "Timbermaw Hold", "H" }, vendors = { { "Meilosh", { 361 }, "H" } } },  -- Formula: Enchant Weapon - Agility
+    [19445] = { spell = 23800, rep = { "Timbermaw Hold", "H" }, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Formula: Enchant Weapon - Agility
     [19446] = { spell = 23801, rep = { "Argent Dawn", "H" }, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Formula: Enchant Bracer - Mana Regeneration
     [19447] = { spell = 23802, rep = { "Argent Dawn", "R" }, vendors = { { "Argent Quartermaster Hasana", { 85 }, "AH" }, { "Argent Quartermaster Lightspark", { 28 }, "AH" }, { "Quartermaster Miranda Breechlock", { 139 }, "AH" } } },  -- Formula: Enchant Bracer - Healing
     [19448] = { spell = 23803, rep = { "Thorium Brotherhood", "H" }, vendors = { { "Lokhtos Darkbargainer", { 1584 }, "AH" } } },  -- Formula: Enchant Weapon - Mighty Spirit
@@ -391,7 +391,7 @@ ns.SOURCES = {
     [20756] = { spell = 25129, rep = { "Zandalar Tribe", "H" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Formula: Brilliant Wizard Oil
     [20757] = { spell = 25130, rep = { "Zandalar Tribe", "F" }, vendors = { { "Rin'wosho the Trader", { 33 }, "AH" } } },  -- Formula: Brilliant Mana Oil
     [20758] = { spell = 25124, vendors = { { "Jessara Cordell", { 1519 }, "A" }, { "Nata Dawnstrider", { 1638 }, "H" }, { "Kithas", { 1637 }, "H" }, { "Vaean", { 1657 }, "A" }, { "Thaddeus Webb", { 1497 }, "H" }, { "Tilli Thistlefuzz", { 1537 }, "A" }, { "Lilly", { 130 }, "H" }, { "Leo Sarn", { 130 }, "H" }, { "Kania", { 1377 }, "AH" }, { "Nasalanna Windsinger", { 16593 }, "AH" } } },  -- Formula: Minor Wizard Oil
-    [22392] = { spell = 27837, rep = { "Timbermaw Hold", "F" }, vendors = { { "Meilosh", { 361 }, "H" } } },  -- Formula: Enchant 2H Weapon - Agility
+    [22392] = { spell = 27837, rep = { "Timbermaw Hold", "F" }, vendors = { { "Meilosh", { 361 }, "AH" } } },  -- Formula: Enchant 2H Weapon - Agility
     [249474] = { spell = 1248458, drops = { { "Coastal Frenzy", { 148 }, "14-16" }, { "Vile Fin Tidehunter", { 130 }, "13-14" } } },  -- Formula: Enchant Bracer - Minor Intellect
     [249475] = { spell = 1248459, drops = { { "Dark Strand Cultist", { 331 }, "18-19" } } },  -- Formula: Enchant Bracer - Minor Healing Power
     [249476] = { spell = 1248752, favor = { 45 }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Mystic Mushroom

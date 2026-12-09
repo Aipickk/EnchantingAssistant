@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+- Merchant's Favor help updated for the 8 December 2026 hotfixes: the new one-time camp quests "You're Hired!" (3 more crates: 25 Favor, 3000 reputation) and "Special Deliveries" (3 Craftsman's Writs: 30 Favor, 4000 reputation), and Craftsman's Writs, now one-time quests worth 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35).
+- Fix: the formulas sold by Meilosh (Timbermaw Hold, Felwood) now show their vendor to Alliance players too; they only showed for the Horde.
+
 ## 1.1.0
 
 - New "To craft and use yourself" list on the step page: up to 3 items to craft for your level and class (wands, staves, off-hand items, idols, librams, totems, trinkets), one per slot, with where to get the formula.
