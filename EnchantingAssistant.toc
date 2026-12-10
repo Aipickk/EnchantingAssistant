@@ -4,7 +4,7 @@
 ## Notes: Shows your next Enchanting step from 1 to 300, the dust, essences, shards and rods you need, every formula with its materials and where to get it, and the trainers of each rank.
 ## Notes-frFR: Affiche ta prochaine étape d'Enchantement de 1 à 300, les poussières, essences, éclats et bâtonnets nécessaires, chaque formule avec ses composants et où la trouver, et les maîtres de chaque rang.
 ## Author: Aipickk
-## Version: 1.2.0
+## Version: 1.2.1
 ## Category: Professions
 ## Category-frFR: Métiers
 ## IconTexture: Interface\AddOns\EnchantingAssistant\Media\Logo

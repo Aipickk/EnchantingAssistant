@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Fix: the first time you opened the window after logging in, some of its texts could stay empty until a /reload. The window's fonts now load as soon as you log in, and its texts are written again once the fonts are ready.
+
 ## 1.2.0
 
 - New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: Enchanted Lute (trainer, skill 20), Arcane Salvager (blueprint from the Shade of the Archmage or Charlga Razorflank, skill 140) and Arcane Forge (blueprint from Nanaya, skill 300; its Maker's Spark also drops from Nanaya).
