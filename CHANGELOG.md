@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0
+
+- New **Camp** tab: the camp objects of the profession, whether you know each one, where to learn it and its materials: Enchanted Lute (trainer, skill 20), Arcane Salvager (blueprint from the Shade of the Archmage or Charlga Razorflank, skill 140) and Arcane Forge (blueprint from Nanaya, skill 300; its Maker's Spark also drops from Nanaya).
+- Reputations in the Camp tab: every reputation your recipes ask for, your standing, how much you still need for the highest standing asked, and how to gain it (repeatable turn-ins with the items and how many, quests and zones).
+- Recipes sold against a reputation now show how much reputation you still need, or "reached".
+- Shorter tab names (Step, Shopping) so the four tabs fit.
+
 ## 1.1.1
 
 - Merchant's Favor help updated for the 8 December 2026 hotfixes: the new one-time camp quests "You're Hired!" (3 more crates: 25 Favor, 3000 reputation) and "Special Deliveries" (3 Craftsman's Writs: 30 Favor, 4000 reputation), and Craftsman's Writs, now one-time quests worth 175 / 225 / 300 reputation and up to 1g / 2g 50s / 6g (Journeyman / Expert / Artisan; Expert from level 20, Artisan from level 35).

@@ -13,6 +13,7 @@
 - The 40 formulas sold for Merchant's Favor at the camps of the Azeroth Commerce Authority (Alynsia, Alliance) and Durotar Supply and Logistics (Beneris, Horde) show their Favor cost, the reputation they need and how to earn Merchant's Favor. Formulas that need a reputation show the faction and the standing.
 - Opens next to the profession window when you open Enchanting, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item, recipe and zone names come from the game, so they appear in your client's language. The interface is in English and French.
+- **Camp tab**: the camp objects of the profession (Enchanted Lute (trainer, skill 20), Arcane Salvager (blueprint from the Shade of the Archmage or Charlga Razorflank, skill 140) and Arcane Forge (blueprint from Nanaya, skill 300; its Maker's Spark also drops from Nanaya)), whether you know each one, and its materials. Below, every reputation your recipes ask for: your standing, how much you still need, and how to gain it (repeatable turn-ins with the items and how many, quests and zones). Recipes sold against a reputation also show how much you still need.
 
 ## Commands
 
@@ -65,6 +66,7 @@ The window uses Cormorant SC and Quattrocento Sans, under the SIL Open Font Lice
 - Les 40 formules vendues contre de la Faveur marchande aux camps de l'Administration commerciale d'Azeroth (Alynsia, Alliance) et des Transports logistiques Durotar (Beneris, Horde) affichent leur coût en Faveur, la réputation demandée et comment gagner de la Faveur marchande. Les formules qui demandent une réputation affichent la faction et le niveau demandé.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres l'Enchantement, et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets, des recettes et des zones viennent du jeu, dans la langue de ton client. L'interface est en français et en anglais.
+- **Onglet Camp** : les objets de camp du métier (Luth enchanté (maître, compétence 20), Récupérateur arcanique (plan sur l'Ombre de l'archimage ou Charlga Trancheflanc, compétence 140) et Forge arcanique (plan sur Nanaya, compétence 300 ; son Étincelle d'invention tombe aussi sur Nanaya)), si tu connais chacun, et ses composants. En dessous, chaque réputation que demandent tes recettes : où tu en es, combien il te manque et comment la gagner (objets à rendre en boucle et combien, quêtes et zones). Les recettes vendues contre une réputation indiquent aussi combien il te manque.
 
 ## Commandes
 
