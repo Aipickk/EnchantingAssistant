@@ -168,14 +168,21 @@ local function RepRow(parent, width)
     return row
 end
 
+-- A section title on its own frame, with a line under it.
+local HEADER_HEIGHT = 20
+
 local function Header(parent, width)
-    local h = Text(parent, "GameFontNormal", C.gold, width - 12)
-    local line = parent:CreateTexture(nil, "ARTWORK")
+    local holder = CreateFrame("Frame", nil, parent)
+    holder:SetSize(width - 12, HEADER_HEIGHT)
+    holder.text = Text(holder, "GameFontNormal", C.gold)
+    holder.text:SetPoint("TOPLEFT", 0, 0)
+    holder.text:SetPoint("RIGHT", 0, 0)
+    local line = holder:CreateTexture(nil, "ARTWORK")
     line:SetHeight(1)
     line:SetColorTexture(unpack(C.cardBorder))
-    line:SetPoint("TOPLEFT", h, "BOTTOMLEFT", 0, -3)
-    line:SetWidth(width - 12)
-    return h
+    line:SetPoint("BOTTOMLEFT", 0, 2)
+    line:SetPoint("BOTTOMRIGHT", 0, 2)
+    return holder
 end
 
 ----------------------------------------------------------------------
@@ -285,8 +292,6 @@ function ns.BuildCampPage(page, width)
 
     ui.campHeader = Header(child, width - 18)
     ui.repHeader = Header(child, width - 18)
-    ui.campHeader:SetText(T.CAMP_HEADER)
-    ui.repHeader:SetText(T.REP_HEADER)
     ui.noRep = Text(child, "GameFontHighlightSmall", C.muted, width - 40)
     ui.noRep:SetText(T.NO_REP)
     ui.campRows, ui.repRows = {}, {}
@@ -305,7 +310,8 @@ function ns.RefreshCampPage(skill)
 
     ui.campHeader:ClearAllPoints()
     ui.campHeader:SetPoint("TOPLEFT", 6, -y)
-    y = y + ui.campHeader:GetStringHeight() + 10
+    ui.campHeader.text:SetText(T.CAMP_HEADER)
+    y = y + HEADER_HEIGHT + 6
 
     local shown = 0
     for _, item in ipairs(ns.CAMP or {}) do
@@ -340,7 +346,8 @@ function ns.RefreshCampPage(skill)
     y = y + 8
     ui.repHeader:ClearAllPoints()
     ui.repHeader:SetPoint("TOPLEFT", 6, -y)
-    y = y + ui.repHeader:GetStringHeight() + 10
+    ui.repHeader.text:SetText(T.REP_HEADER)
+    y = y + HEADER_HEIGHT + 6
 
     local needs = ns.RepNeeds and ns.RepNeeds() or {}
     for i, entry in ipairs(needs) do
