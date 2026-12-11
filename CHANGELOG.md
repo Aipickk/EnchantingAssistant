@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.3
+
+- Fix: some texts of the window could still stay empty at the first opening (this addon refreshes every second while item names load, which used up the font redraws before the window opened). The fonts are now redrawn each time the window opens.
+
 ## 1.2.2
 
 - Fix: some texts of the window still stayed empty the first time it opened after launching the game. The window now switches its texts to the game's font for an instant and back to its own font, which makes the game draw them (tested in game).
