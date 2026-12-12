@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.0
+
+English:
+- New: Auction House prices of the materials (idea from a player). Each missing material shows what it costs, with the total for the current step and for the whole shopping list.
+- Prices come from your own Auction House searches, from Gold Rush when it is installed, or from Auctionator or TSM. The tooltip shows the price of one unit, its source and its age. Materials sold by a merchant are left out.
+- New setting to hide the prices.
+
+Français :
+- Nouveau : prix des composants à l'hôtel des ventes (idée d'un joueur). Chaque composant qui manque affiche son coût, avec le total pour l'étape en cours et pour toute la liste de courses.
+- Les prix viennent de tes recherches à l'hôtel des ventes, de Gold Rush s'il est installé, ou d'Auctionator ou TSM. L'infobulle montre le prix d'une unité, sa source et son âge. Les composants vendus par un marchand sont laissés de côté.
+- Nouveau réglage pour masquer les prix.
+
 ## 1.2.3
 
 - Fix: some texts of the window could still stay empty at the first opening (this addon refreshes every second while item names load, which used up the font redraws before the window opened). The fonts are now redrawn each time the window opens.
