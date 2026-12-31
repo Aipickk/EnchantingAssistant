@@ -45,6 +45,12 @@ function ns.IsMaterial(itemID)
                 materials[mat[1]] = true
             end
         end
+        -- Recipes that no longer bind when picked up (see Sources.lua).
+        for itemID, src in pairs(ns.SOURCES or {}) do
+            if src.ah then
+                materials[itemID] = true
+            end
+        end
     end
     return materials[itemID] or false
 end

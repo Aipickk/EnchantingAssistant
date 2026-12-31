@@ -366,6 +366,10 @@ function ns.RefreshCampPage(skill)
                 lines[#lines + 1] = "- " .. l
             end
         end
+        local extra = ns.RepExtraText and ns.RepExtraText(entry.faction)
+        if extra then
+            lines[#lines + 1] = extra
+        end
         row.how:SetText(table.concat(lines, "\n"))
         local height = 8 + 14 + 3 + row.how:GetStringHeight() + 8
         row:SetHeight(height)

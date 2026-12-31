@@ -406,7 +406,7 @@ ns.SOURCES = {
     [249485] = { spell = 1248748, favor = { 45 }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Orb of Souls
     [249486] = { spell = 1248460, vendors = { { "Molkar", { 405 }, "AH" } }, quests = { { "Mysterious Mysticism", 92755, 405, 30, 3 } } },  -- Formula: Enchant Bracer - Lesser Agility
     [249487] = { spell = 1248461, drops = { { "Boulderfist Magus", { 45 }, "36-37" } } },  -- Formula: Twisted Nether Wand
-    [249488] = { spell = 1248497, drops = { { "Mage Hunter", { 405 }, "38-39" } } },  -- Formula: Enchant Bracer - Agility
+    [249488] = { spell = 1248497, ah = true, drops = { { "Mage Hunter", { 405 }, "38-39" } } },  -- Formula: Enchant Bracer - Agility
     [249489] = { spell = 1248498, vendors = { { "Molkar", { 405 }, "AH" } }, quests = { { "Mysterious Mysticism", 92755, 405, 30, 3 } } },  -- Formula: Enchant Bracer - Lesser Healing Power
     [249493] = { spell = 1248974, favor = { 120, "F" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Talons of Wrath
     [249494] = { spell = 1249006, favor = { 120, "F" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Libram of Invocation

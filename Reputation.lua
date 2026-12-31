@@ -32,6 +32,9 @@ local EN = {
     DUNGEON_ITEMS = "One-time quests for dungeon items: 300 reputation each.",
     BARKSKIN_QUESTS = "Quests at Barkskin Burrow (%s): 200 to 500 reputation each, one time.",
     CAMP_FAVOR = "Camp reputation: Waylaid Crates and the camp quests.",
+    HYJAL_BOSS = "Bosses of %s: 250 reputation each, up to Exalted.",
+    HYJAL_TRASH = "Other monsters of %s: 10 to 50 reputation each, up to Friendly.",
+    HYJAL_QUESTS = "8 quests in %s and %s: 1,250 reputation in all (one time).",
 }
 
 local FR = {
@@ -55,6 +58,9 @@ local FR = {
     DUNGEON_ITEMS = "Quêtes uniques pour des objets de donjon : 300 de réputation chacune.",
     BARKSKIN_QUESTS = "Quêtes au Terrier des Peau-d'écorce (%s) : de 200 à 500 de réputation chacune, une fois.",
     CAMP_FAVOR = "Réputation du camp : Caisses égarées et quêtes du camp.",
+    HYJAL_BOSS = "Boss : %s, 250 de réputation chacun, jusqu'à Exalté.",
+    HYJAL_TRASH = "Autres monstres : %s, 10 à 50 de réputation chacun, jusqu'à Amical.",
+    HYJAL_QUESTS = "8 quêtes dans %s et %s : 1 250 de réputation en tout (une fois).",
 }
 
 local T = (GetLocale and GetLocale() == "frFR") and FR or EN
@@ -71,6 +77,7 @@ ns.REP_FACTIONS = {
     ["Earthen Ring"] = { id = 2787, fr = "Le Cercle terrestre", side = "H" },
     ["Kirin Tor"] = { id = 2740, fr = "Kirin Tor", side = "A" },
     ["Barkskin Burrow"] = { id = 2747, fr = "Terrier des Peau-d'écorce" },
+    ["Guardians of Hyjal"] = { id = 2765, fr = "Gardiens d'Hyjal" },
     ["Azeroth Commerce Authority"] = { id = 2586, fr = "Autorité commerciale d'Azeroth", side = "A" },
     ["Durotar Supply and Logistics"] = { id = 2587, fr = "Transports logistiques Durotar", side = "H" },
 }
@@ -131,8 +138,20 @@ ns.REP_HOW = {
         { text = "BARKSKIN_QUESTS", zones = { 616 } },
         { items = { { 263439, 8 } }, rep = 150, zone = 361 },
     },
+    -- Wowhead guide of 16 December 2026 (13 Hyjal Summit bosses).
+    [2765] = {
+        { text = "HYJAL_BOSS", zones = { 16597 } },
+        { text = "HYJAL_TRASH", zones = { 16597 } },
+        { text = "HYJAL_QUESTS", zones = { 616, 16597 } },
+    },
     [2586] = { { favor = "A" } },
     [2587] = { { favor = "H" } },
+}
+
+-- Text always shown under a reputation in the Camp tab, when the addon's
+-- locale has it: L[key], with item names in the player's language.
+ns.REP_EXTRA = {
+    ["Guardians of Hyjal"] = { key = "AISARRA_CAMP", items = { 274020, 274030 } },
 }
 
 -- Lowest value of each standing (reputation counted from Neutral = 0).
@@ -241,6 +260,20 @@ local function ItemName(id)
         C_Item.RequestLoadItemDataByID(id)
     end
     return name or (ns.L and ns.L["LOADING"]) or "..."
+end
+
+-- Extra line of a reputation (see ns.REP_EXTRA), or nil.
+function ns.RepExtraText(faction)
+    local extra = ns.REP_EXTRA[faction]
+    local text = extra and ns.L and ns.L[extra.key]
+    if type(text) ~= "string" or text == extra.key then
+        return nil
+    end
+    local names = {}
+    for i, id in ipairs(extra.items) do
+        names[i] = ItemName(id)
+    end
+    return string.format(text, unpack(names))
 end
 
 -- Lines telling how to gain the reputation of "faction".

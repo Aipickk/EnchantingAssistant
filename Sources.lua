@@ -143,6 +143,17 @@ function ns.FavorText(vendors, favor)
     return text
 end
 
+-- Item name in the player's language, or nil while the game has not
+-- loaded it yet (it is then asked to the server).
+local function ItemName(itemID)
+    local get = (C_Item and C_Item.GetItemNameByID) or GetItemInfo
+    local name = get and get(itemID)
+    if not name and C_Item and C_Item.RequestLoadItemDataByID then
+        C_Item.RequestLoadItemDataByID(itemID)
+    end
+    return name
+end
+
 -- Lines describing where to get a recipe item, or nil.
 -- "max" limits the number of lines (default: all).
 function ns.RecipeSourceText(itemID, max)
@@ -194,7 +205,26 @@ function ns.RecipeSourceText(itemID, max)
         end
     end
     if src.note then
-        lines[#lines + 1] = L[src.note]
+        local text = L[src.note]
+        if src.noteItems then
+            -- the note names items: their names come from the game, in the
+            -- player's language
+            local names = {}
+            for i, id in ipairs(src.noteItems) do
+                names[i] = (ns.GetItemName and ns.GetItemName(id)) or ItemName(id) or L["LOADING"]
+            end
+            text = string.format(text, unpack(names))
+        end
+        lines[#lines + 1] = text
+    end
+    if src.ah then
+        -- no longer binds when picked up: sold at the auction house too
+        local text = L["AH_RECIPE"]
+        local price = ns.AuctionPrice and ns.db and ns.AuctionPrice(itemID)
+        if price then
+            text = text .. string.format(L["AH_RECIPE_PRICE"], ns.Money(price))
+        end
+        lines[#lines + 1] = text
     end
     if src.world and #lines == 0 then
         lines[#lines + 1] = L["WORLD_DROP"]
@@ -227,15 +257,6 @@ local function BuildIndex()
             unmatched[#unmatched + 1] = id
         end
     end
-end
-
-local function ItemName(itemID)
-    local get = (C_Item and C_Item.GetItemNameByID) or GetItemInfo
-    local name = get and get(itemID)
-    if not name and C_Item and C_Item.RequestLoadItemDataByID then
-        C_Item.RequestLoadItemDataByID(itemID)
-    end
-    return name
 end
 
 -- Returns the recipe item that teaches "spellID", or nil. When Wowhead did

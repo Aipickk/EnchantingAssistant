@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.4.0
+
+English:
+- Formula: Enchant Bracer - Agility no longer binds when picked up since Blizzard's 17 December 2026 hotfixes, so you can now buy it at the Auction House. The addon says so next to where it drops, with the last Auction House price seen.
+- What's new window: after each update, the changes open once at login (never in combat, nothing on a fresh install). "Don't show again" box, and /ench news opens it again.
+
+Français :
+- La formule Enchant Bracer - Agility (brassards, Agilité) n'est plus liée quand on la ramasse depuis les correctifs de Blizzard du 17 décembre 2026 : tu peux donc l'acheter à l'hôtel des ventes. L'addon le dit à côté de l'endroit où elle tombe, avec le dernier prix vu à l'hôtel des ventes.
+- Fenêtre des nouveautés : après chaque mise à jour, les changements s'ouvrent une fois à la connexion (jamais en combat, rien sur une installation neuve). Case « Ne plus afficher », et /ench nouveautes la rouvre.
+
 ## 1.3.0
 
 English:

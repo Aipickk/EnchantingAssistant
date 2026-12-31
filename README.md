@@ -23,6 +23,7 @@
 - `/ench recipes` or `/ench recettes`: open the recipes tab
 - `/ench reset`: move the window back to its default position
 - `/ench minimap` or `/ench minicarte`: show or hide the minimap button
+- `/ench news`: what's new in the latest version (this window also opens once after each update)
 - `/ench help` or `/ench aide`: list the commands
 
 ## Minimap button and settings
@@ -77,6 +78,7 @@ The window uses Cormorant SC and Quattrocento Sans, under the SIL Open Font Lice
 - `/ench recettes` ou `/ench recipes` : ouvrir l'onglet Recettes
 - `/ench reset` : replacer la fenêtre à sa position de départ
 - `/ench minicarte` ou `/ench minimap` : afficher ou cacher le bouton de la minicarte
+- `/ench nouveautes` : les nouveautés de la dernière version (cette fenêtre s'ouvre aussi une fois après chaque mise à jour)
 - `/ench aide` ou `/ench help` : lister les commandes
 
 ## Bouton de la minicarte et réglages
