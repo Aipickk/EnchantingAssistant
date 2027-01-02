@@ -278,7 +278,11 @@ ns.RECIPES = {
     { spell = 25080, skill = 300, source = "item", item = 20731, mats = { { 20725, 3 }, { 14344, 8 }, { 7082, 4 } } }, -- Enchant Gloves - Superior Agility
     { spell = 1248640, skill = 300, source = "item", item = 274398, mats = { { 20725, 4 }, { 16203, 8 }, { 7076, 4 } } }, -- Enchant Gloves - Superior Strength
     { spell = 25072, skill = 300, source = "item", item = 20726, mats = { { 20725, 4 }, { 14344, 6 }, { 18512, 8 } } }, -- Enchant Gloves - Threat
+    { spell = 1219578, skill = 300, source = "item", item = 274392, mats = { { 20725, 2 }, { 16204, 18 }, { 7080, 2 } } }, -- Enchant Off-Hand - Excellent Spirit
+    { spell = 1219577, skill = 300, source = "item", item = 274391, mats = { { 20725, 2 }, { 16204, 18 }, { 7082, 2 } } }, -- Enchant Off-Hand - Superior Intellect
     { spell = 1219579, skill = 300, source = "item", item = 274393, mats = { { 14344, 6 }, { 16204, 18 }, { 7082, 1 }, { 7080, 1 } } }, -- Enchant Off-Hand - Wisdom
+    { spell = 1220623, skill = 300, source = "item", item = 274400, mats = { { 14344, 5 }, { 16204, 15 }, { 12938, 1 } } }, -- Enchant Shield - Critical Strike
+    { spell = 1219581, skill = 300, source = "item", item = 274395, mats = { { 14344, 6 }, { 16204, 18 }, { 7076, 2 } } }, -- Enchant Shield - Excellent Stamina
     { spell = 20034, skill = 300, source = "item", item = 16252, mats = { { 14344, 4 }, { 12811, 2 } } }, -- Enchant Weapon - Crusader
     { spell = 22750, skill = 300, source = "item", item = 18260, mats = { { 14344, 4 }, { 16203, 8 }, { 12803, 6 }, { 7080, 6 }, { 12811, 1 } } }, -- Enchant Weapon - Healing Power
     { spell = 20032, skill = 300, source = "item", item = 16254, mats = { { 14344, 6 }, { 12808, 6 }, { 12803, 6 } } }, -- Enchant Weapon - Lifestealing
@@ -446,10 +450,14 @@ ns.SOURCES = {
     [249539] = { spell = 1248665, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Bracer - Superior Deflection
     [273103] = { spell = 1263056, drops = { { "Shade of the Archmage", { 16544 }, "" }, { "Charlga Razorflank", { 491 }, "33" } } },  -- Blueprint: Arcane Salvager
     [273116] = { spell = 1263082, drops = { { "Nanaya", { 16667 }, "" } } },  -- Blueprint: Arcane Forge
+    [274391] = { spell = 1219577, rep = { "Guardians of Hyjal", "F" }, quests = { { "Dust to Dust", 96422, 616, 60, 3 } }, note = "DUST_TO_DUST" },  -- Formula: Enchant Off Hand - Superior Intellect
+    [274392] = { spell = 1219578, rep = { "Guardians of Hyjal", "F" }, quests = { { "Dust to Dust", 96422, 616, 60, 3 } }, note = "DUST_TO_DUST" },  -- Formula: Enchant Off Hand - Excellent Spirit
     [274393] = { spell = 1219579, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Off Hand - Wisdom
     [274394] = { spell = 1219580, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant 2H Weapon - Spellblasting
+    [274395] = { spell = 1219581, rep = { "Guardians of Hyjal", "F" }, quests = { { "Dust to Dust", 96422, 616, 60, 3 } }, note = "DUST_TO_DUST" },  -- Formula: Enchant Shield - Excellent Stamina
     [274398] = { spell = 1248640, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Gloves - Superior Strength
     [274399] = { spell = 1219587, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Cloak - Agility
+    [274400] = { spell = 1220623, rep = { "Guardians of Hyjal", "F" }, quests = { { "Dust to Dust", 96422, 616, 60, 3 } }, note = "DUST_TO_DUST" },  -- Formula: Enchant Shield - Critical Strike
     [274401] = { spell = 1220624, favor = { 240, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Bracer - Greater Spellpower
     [274424] = { spell = 1294054, rep = { "Barkskin Burrow", "H" }, vendors = { { "Dala Fairmaw", { 616 }, "AH" } } },  -- Formula: Enchant Gloves - Lotus Claw
     [289560] = { spell = 1328948, favor = { 180, "H" }, vendors = { { "Beneris", { 17 }, "H" }, { "Alynsia", { 44 }, "A" } } },  -- Formula: Enchant Boots - Speed

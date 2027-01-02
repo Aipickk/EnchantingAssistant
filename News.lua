@@ -56,6 +56,19 @@ local TEXT = {
 -- Same lines as the CurseForge changelog, newest first.
 ns.NEWS = {
     {
+        version = "1.4.1",
+        en = {
+            "Four new recipes (skill 300): Enchant Off-Hand - Superior Intellect (+9 Intellect) and Excellent Spirit (+12 Spirit), Enchant Shield - Excellent Stamina (+12 Stamina) and Critical Strike (+1% critical strike chance), with their materials. 219 recipes in all.",
+            "Their source: the quest Dust to Dust, given by Aisarra Nightmeadow (Mount Hyjal, 71.0, 51.2) once you are Friendly with the Guardians of Hyjal with Enchanting 300. You choose only one of the four formulas.",
+            "Camp tab: the Guardians of Hyjal are added to the reputations, with how to gain it.",
+        },
+        fr = {
+            "Quatre nouvelles recettes (compétence 300) : main gauche, Intelligence excellente (+9 Intelligence) et Esprit remarquable (+12 Esprit) ; bouclier, Endurance excellente (+12 Endurance) et Coup critique (+1 % de chances de coup critique), avec leurs composants. 219 recettes en tout.",
+            "Leur source : la quête Dust to Dust, donnée par Aisarra Noctepré (mont Hyjal, 71.0, 51.2) une fois Amical avec les Gardiens d'Hyjal et avec 300 en Enchantement. Tu choisis une seule des quatre formules.",
+            "Onglet Camp : les Gardiens d'Hyjal sont ajoutés aux réputations, avec comment la gagner.",
+        },
+    },
+    {
         version = "1.4.0",
         en = {
             "Formula: Enchant Bracer - Agility no longer binds when picked up since Blizzard's 17 December 2026 hotfixes, so you can now buy it at the Auction House. The addon says so next to where it drops, with the last Auction House price seen.",

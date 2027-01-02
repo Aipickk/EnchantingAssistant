@@ -151,7 +151,10 @@ ns.REP_HOW = {
 -- Text always shown under a reputation in the Camp tab, when the addon's
 -- locale has it: L[key], with item names in the player's language.
 ns.REP_EXTRA = {
-    ["Guardians of Hyjal"] = { key = "AISARRA_CAMP", items = { 274020, 274030 } },
+    ["Guardians of Hyjal"] = {
+        { key = "AISARRA_CAMP", items = { 274020, 274030 } },
+        { key = "AISARRA_AMMO", items = { 274387, 274388 } },
+    },
 }
 
 -- Lowest value of each standing (reputation counted from Neutral = 0).
@@ -262,18 +265,20 @@ local function ItemName(id)
     return name or (ns.L and ns.L["LOADING"]) or "..."
 end
 
--- Extra line of a reputation (see ns.REP_EXTRA), or nil.
+-- Extra lines of a reputation (see ns.REP_EXTRA), or nil.
 function ns.RepExtraText(faction)
-    local extra = ns.REP_EXTRA[faction]
-    local text = extra and ns.L and ns.L[extra.key]
-    if type(text) ~= "string" or text == extra.key then
-        return nil
+    local lines = {}
+    for _, extra in ipairs(ns.REP_EXTRA[faction] or {}) do
+        local text = ns.L and ns.L[extra.key]
+        if type(text) == "string" and text ~= extra.key then
+            local names = {}
+            for i, id in ipairs(extra.items) do
+                names[i] = ItemName(id)
+            end
+            lines[#lines + 1] = string.format(text, unpack(names))
+        end
     end
-    local names = {}
-    for i, id in ipairs(extra.items) do
-        names[i] = ItemName(id)
-    end
-    return string.format(text, unpack(names))
+    return lines[1] and table.concat(lines, "\n") or nil
 end
 
 -- Lines telling how to gain the reputation of "faction".
